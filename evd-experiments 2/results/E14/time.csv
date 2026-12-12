@@ -1,0 +1,9 @@
+algorithm,mean_ms,max_ms
+EVD-full,13.337,8819.8
+EVD,1.132,128.2
+ECDF,12.394,3896.0
+Gu-Easwaran,36.001,3126.9
+Ekberg-Yi,5.124,271.7
+MC-Flex,0.023,4.1
+EDF-VD,0.01,2.7
+EDF-AD,0.01,4.0

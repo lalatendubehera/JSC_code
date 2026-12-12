@@ -1,0 +1,122 @@
+\begin{figure*}[!htbp]
+\centering
+\begin{subfigure}[b]{0.31\textwidth}
+\begin{adjustbox}{width=\linewidth}
+\begin{tikzpicture}
+  \begin{axis}[
+    xlabel={Utilization $U_B$},
+    ylabel={DMR of \textit{LC} jobs},
+    legend pos=north west,
+    legend style={font=\scriptsize},
+    grid=major,
+    grid style={draw=black!10},
+    ymin=0,
+    xtick={0.5,0.6,0.7,0.8,0.9,0.95}
+  ]
+    \addplot+[color=blue, mark=*] coordinates {(0.5,0.12) (0.6,0.1494) (0.7,0.1736) (0.8,0.2215) (0.9,0.2098) (0.95,0.2324)};
+    \addplot+[color=green!60!black, mark=diamond*] coordinates {(0.5,0.12) (0.6,0.1497) (0.7,0.1808) (0.8,0.2312) (0.9,0.2206) (0.95,0.2386)};
+    \legend{{EVD},{EDF-VD}}
+  \end{axis}
+\end{tikzpicture}
+\end{adjustbox}
+\caption{Overrun probability $=0.3$}
+\label{Graph9:0}
+\end{subfigure}
+\hfill
+\begin{subfigure}[b]{0.31\textwidth}
+\begin{adjustbox}{width=\linewidth}
+\begin{tikzpicture}
+  \begin{axis}[
+    xlabel={Utilization $U_B$},
+    ylabel={DMR of \textit{LC} jobs},
+    legend pos=north west,
+    legend style={font=\scriptsize},
+    grid=major,
+    grid style={draw=black!10},
+    ymin=0,
+    xtick={0.5,0.6,0.7,0.8,0.9,0.95}
+  ]
+    \addplot+[color=blue, mark=*] coordinates {(0.5,0.1879) (0.6,0.233) (0.7,0.2664) (0.8,0.3314) (0.9,0.3276) (0.95,0.3584)};
+    \addplot+[color=green!60!black, mark=diamond*] coordinates {(0.5,0.1879) (0.6,0.2334) (0.7,0.277) (0.8,0.345) (0.9,0.3419) (0.95,0.365)};
+    \legend{{EVD},{EDF-VD}}
+  \end{axis}
+\end{tikzpicture}
+\end{adjustbox}
+\caption{Overrun probability $=0.5$}
+\label{Graph9:1}
+\end{subfigure}
+\hfill
+\begin{subfigure}[b]{0.31\textwidth}
+\begin{adjustbox}{width=\linewidth}
+\begin{tikzpicture}
+  \begin{axis}[
+    xlabel={Utilization $U_B$},
+    ylabel={DMR of \textit{LC} jobs},
+    legend pos=north west,
+    legend style={font=\scriptsize},
+    grid=major,
+    grid style={draw=black!10},
+    ymin=0,
+    xtick={0.5,0.6,0.7,0.8,0.9,0.95}
+  ]
+    \addplot+[color=blue, mark=*] coordinates {(0.5,0.2474) (0.6,0.3074) (0.7,0.3475) (0.8,0.4265) (0.9,0.4331) (0.95,0.4734)};
+    \addplot+[color=green!60!black, mark=diamond*] coordinates {(0.5,0.2474) (0.6,0.3079) (0.7,0.3607) (0.8,0.4424) (0.9,0.4483) (0.95,0.4783)};
+    \legend{{EVD},{EDF-VD}}
+  \end{axis}
+\end{tikzpicture}
+\end{adjustbox}
+\caption{Overrun probability $=0.7$}
+\label{Graph9:2}
+\end{subfigure}
+\\[2mm]
+\caption{DMR of \textit{LC} jobs (discarded or late) for task sets admitted by both EVD and EDF-VD, for a varying probability of \textit{HC} overruns.}
+\label{Graph9}
+\end{figure*}
+
+\begin{table}[!htbp]
+\centering
+\caption{Runtime validation: \textit{HC} deadline misses of admitted task sets (0 misses among 25762060 simulated \textit{HC} jobs).}
+\label{tab:runtime}
+\begin{tabular}{lccccc}
+\toprule
+$U_B$ & Overrun prob. & Algorithm & Admitted sets & \textit{HC} jobs & \textit{HC} misses \\
+\midrule
+0.5 & 0.3 & EVD & 100 & 824582 & 0 \\
+0.5 & 0.3 & EDF-VD & 100 & 824582 & 0 \\
+0.5 & 0.5 & EVD & 100 & 824394 & 0 \\
+0.5 & 0.5 & EDF-VD & 100 & 824394 & 0 \\
+0.5 & 0.7 & EVD & 100 & 824522 & 0 \\
+0.5 & 0.7 & EDF-VD & 100 & 824522 & 0 \\
+0.6 & 0.3 & EVD & 100 & 842734 & 0 \\
+0.6 & 0.3 & EDF-VD & 100 & 842734 & 0 \\
+0.6 & 0.5 & EVD & 100 & 842502 & 0 \\
+0.6 & 0.5 & EDF-VD & 100 & 842502 & 0 \\
+0.6 & 0.7 & EVD & 100 & 842452 & 0 \\
+0.6 & 0.7 & EDF-VD & 100 & 842452 & 0 \\
+0.7 & 0.3 & EVD & 100 & 795342 & 0 \\
+0.7 & 0.3 & EDF-VD & 100 & 795342 & 0 \\
+0.7 & 0.5 & EVD & 100 & 795292 & 0 \\
+0.7 & 0.5 & EDF-VD & 100 & 795292 & 0 \\
+0.7 & 0.7 & EVD & 100 & 795070 & 0 \\
+0.7 & 0.7 & EDF-VD & 100 & 795070 & 0 \\
+0.8 & 0.3 & EVD & 100 & 900606 & 0 \\
+0.8 & 0.3 & EDF-VD & 90 & 820428 & 0 \\
+0.8 & 0.5 & EVD & 100 & 900906 & 0 \\
+0.8 & 0.5 & EDF-VD & 90 & 820632 & 0 \\
+0.8 & 0.7 & EVD & 100 & 900692 & 0 \\
+0.8 & 0.7 & EDF-VD & 90 & 820508 & 0 \\
+0.9 & 0.3 & EVD & 100 & 798630 & 0 \\
+0.9 & 0.3 & EDF-VD & 45 & 324630 & 0 \\
+0.9 & 0.5 & EVD & 100 & 798590 & 0 \\
+0.9 & 0.5 & EDF-VD & 45 & 324734 & 0 \\
+0.9 & 0.7 & EVD & 100 & 798710 & 0 \\
+0.9 & 0.7 & EDF-VD & 45 & 324786 & 0 \\
+0.95 & 0.3 & EVD & 91 & 731478 & 0 \\
+0.95 & 0.3 & EDF-VD & 11 & 86636 & 0 \\
+0.95 & 0.5 & EVD & 91 & 731546 & 0 \\
+0.95 & 0.5 & EDF-VD & 11 & 86674 & 0 \\
+0.95 & 0.7 & EVD & 91 & 731498 & 0 \\
+0.95 & 0.7 & EDF-VD & 11 & 86596 & 0 \\
+\botrule
+\end{tabular}
+\end{table}

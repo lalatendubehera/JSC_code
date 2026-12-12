@@ -1,0 +1,76 @@
+\begin{figure}[!htbp]
+\centering
+\begin{adjustbox}{width=0.6\linewidth}
+\begin{tikzpicture}
+  \begin{axis}[
+    xlabel={Utilization $U_B$},
+    ylabel={Number of schedulable task sets (out of 1000)},
+    legend pos=south west,
+    legend style={font=\scriptsize},
+    grid=major,
+    grid style={draw=black!10},
+    ymin=0,
+    xmin=0.05,
+    xmax=0.95,
+    xtick={0.1,0.3,0.5,0.7,0.9}
+  ]
+    \addplot+[color=blue, mark=*] coordinates {(0.05,1000) (0.1,1000) (0.15,1000) (0.2,1000) (0.25,1000) (0.3,1000) (0.35,1000) (0.4,1000) (0.45,1000) (0.5,1000) (0.55,1000) (0.6,1000) (0.65,1000) (0.7,1000) (0.75,1000) (0.8,1000) (0.85,995) (0.9,979) (0.95,920)};
+    \addplot+[color=red] coordinates {(0.05,1000) (0.1,1000) (0.15,1000) (0.2,1000) (0.25,1000) (0.3,1000) (0.35,1000) (0.4,1000) (0.45,1000) (0.5,1000) (0.55,1000) (0.6,1000) (0.65,1000) (0.7,1000) (0.75,1000) (0.8,1000) (0.85,989) (0.9,959) (0.95,887)};
+    \addplot+[color=orange] coordinates {(0.05,1000) (0.1,1000) (0.15,1000) (0.2,1000) (0.25,1000) (0.3,1000) (0.35,1000) (0.4,1000) (0.45,1000) (0.5,1000) (0.55,1000) (0.6,1000) (0.65,1000) (0.7,1000) (0.75,1000) (0.8,842) (0.85,665) (0.9,418) (0.95,133)};
+    \addplot+[color=green!60!black] coordinates {(0.05,1000) (0.1,1000) (0.15,1000) (0.2,1000) (0.25,1000) (0.3,1000) (0.35,1000) (0.4,1000) (0.45,1000) (0.5,1000) (0.55,1000) (0.6,1000) (0.65,1000) (0.7,1000) (0.75,1000) (0.8,999) (0.85,989) (0.9,956) (0.95,881)};
+    \addplot+[color=violet] coordinates {(0.05,1000) (0.1,1000) (0.15,1000) (0.2,1000) (0.25,1000) (0.3,1000) (0.35,1000) (0.4,1000) (0.45,1000) (0.5,1000) (0.55,1000) (0.6,1000) (0.65,1000) (0.7,1000) (0.75,1000) (0.8,978) (0.85,918) (0.9,812) (0.95,631)};
+    \legend{{EVD},{Tests A and B},{Test A only},{Test B only},{$\alpha_1,\alpha_2,\alpha_3$ only}}
+  \end{axis}
+\end{tikzpicture}
+\end{adjustbox}
+\caption{Ablation study: contribution of the components of EVD ($n=10$).}
+\label{Graph8}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\begin{adjustbox}{width=0.6\linewidth}
+\begin{tikzpicture}
+  \begin{axis}[
+    xlabel={Utilization $U_B$},
+    ylabel={Admitted task sets},
+    legend pos=north east,
+    legend style={font=\scriptsize},
+    grid=major,
+    grid style={draw=black!10},
+    ymin=0,
+    xmin=0.05,
+    xmax=0.95,
+    xtick={0.1,0.3,0.5,0.7,0.9}
+  ]
+    \addplot+[color=blue] coordinates {(0.05,1000) (0.1,1000) (0.15,1000) (0.2,1000) (0.25,1000) (0.3,1000) (0.35,1000) (0.4,1000) (0.45,1000) (0.5,1000) (0.55,1000) (0.6,1000) (0.65,1000) (0.7,1000) (0.75,1000) (0.8,842) (0.85,665) (0.9,418) (0.95,133)};
+    \addplot+[color=red] coordinates {(0.05,0) (0.1,0) (0.15,0) (0.2,0) (0.25,0) (0.3,0) (0.35,0) (0.4,0) (0.45,0) (0.5,0) (0.55,0) (0.6,0) (0.65,0) (0.7,0) (0.75,0) (0.8,158) (0.85,324) (0.9,541) (0.95,754)};
+    \addplot+[color=orange] coordinates {(0.05,0) (0.1,0) (0.15,0) (0.2,0) (0.25,0) (0.3,0) (0.35,0) (0.4,0) (0.45,0) (0.5,0) (0.55,0) (0.6,0) (0.65,0) (0.7,0) (0.75,0) (0.8,0) (0.85,6) (0.9,20) (0.95,33)};
+    \legend{{Test A},{Test B},{Test C}}
+  \end{axis}
+\end{tikzpicture}
+\end{adjustbox}
+\caption{Number of task sets admitted by Test~A, Test~B, and Test~C of EVD ($n=10$).}
+\label{Graph8b}
+\end{figure}
+
+\begin{table}[!htbp]
+\centering
+\caption{Weighted schedulability of EVD variants ($n=10$).}
+\label{tab:ablation}
+\begin{tabular}{lc}
+\toprule
+Variant & Weighted schedulability \\
+\midrule
+EVD ($K=120$) & 0.9896 \\
+Tests A and B & 0.9838 \\
+Test A only & 0.8149 \\
+Test B only & 0.9829 \\
+$\alpha_1,\alpha_2,\alpha_3$ only & 0.9361 \\
+EVD ($K=12$) & 0.9850 \\
+EVD ($K=24$) & 0.9877 \\
+EVD ($K=60$) & 0.9889 \\
+EVD ($K=240$) & 0.9899 \\
+\botrule
+\end{tabular}
+\end{table}

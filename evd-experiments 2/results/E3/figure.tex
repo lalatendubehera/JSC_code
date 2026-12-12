@@ -1,0 +1,25 @@
+\begin{figure}[!htbp]
+\centering
+\begin{adjustbox}{width=0.6\linewidth}
+\begin{tikzpicture}
+  \begin{axis}[
+    xlabel={Number of tasks in a task set},
+    ylabel={Number of schedulable task sets (out of 1000)},
+    legend pos=north east,
+    legend style={font=\scriptsize},
+    grid=major,
+    grid style={draw=black!10},
+    ymin=0,
+    xtick={10,20,30,40}
+  ]
+    \addplot+[color=blue, mark=*] coordinates {(10,979) (20,994) (30,1000) (40,1000)};
+    \addplot+[color=red, mark=square*] coordinates {(10,418) (20,356) (30,315) (40,321)};
+    \addplot+[color=orange, mark=triangle*] coordinates {(10,279) (20,163) (30,103) (40,84)};
+    \addplot+[color=green!60!black, mark=diamond*] coordinates {(10,409) (20,337) (30,299) (40,302)};
+    \legend{{EVD},{MC-Flex},{EDF-AD},{EDF-VD}}
+  \end{axis}
+\end{tikzpicture}
+\end{adjustbox}
+\caption{Comparison of task sets successfully scheduled for different numbers of tasks ($U_B=0.9$).}
+\label{Graph3}
+\end{figure}

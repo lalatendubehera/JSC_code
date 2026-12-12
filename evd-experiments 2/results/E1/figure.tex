@@ -1,0 +1,26 @@
+\begin{figure}[!htbp]
+\centering
+\begin{adjustbox}{width=0.6\linewidth}
+\begin{tikzpicture}
+  \begin{axis}[
+    xlabel={Number of task sets},
+    ylabel={Schedulable task sets (\%)},
+    legend pos=north east,
+    legend style={font=\scriptsize},
+    grid=major,
+    grid style={draw=black!10},
+    ymin=0,
+    ymax=100,
+    xtick={100,200,300,400,500,600,700,800,900,1000}
+  ]
+    \addplot+[color=blue, mark=*] coordinates {(100,100) (200,98.5) (300,98.33) (400,98.5) (500,98.4) (600,98.5) (700,98) (800,98.25) (900,98) (1000,97.9)};
+    \addplot+[color=red, mark=square*] coordinates {(100,45) (200,41) (300,43.33) (400,44.25) (500,44.4) (600,43.33) (700,43.14) (800,43.62) (900,43) (1000,41.8)};
+    \addplot+[color=orange, mark=triangle*] coordinates {(100,33) (200,28.5) (300,29.33) (400,30.25) (500,30.8) (600,30.5) (700,30) (800,29.5) (900,28.89) (1000,27.9)};
+    \addplot+[color=green!60!black, mark=diamond*] coordinates {(100,45) (200,39) (300,42) (400,43) (500,43.4) (600,42.33) (700,42.29) (800,42.75) (900,42.11) (1000,40.9)};
+    \legend{{EVD},{MC-Flex},{EDF-AD},{EDF-VD}}
+  \end{axis}
+\end{tikzpicture}
+\end{adjustbox}
+\caption{Comparison of task sets successfully scheduled for $U_B=0.9$ and $n=10$.}
+\label{Graph1}
+\end{figure}

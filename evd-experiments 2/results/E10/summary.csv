@@ -1,0 +1,13 @@
+U_B,configuration,evd_only_sets,sets_with_hc_miss,percent
+0.5,EVD,0,0,0.0
+0.5,EDF-VD virtual deadlines,0,0,0.0
+0.6,EVD,0,0,0.0
+0.6,EDF-VD virtual deadlines,0,0,0.0
+0.7,EVD,0,0,0.0
+0.7,EDF-VD virtual deadlines,0,0,0.0
+0.8,EVD,100,0,0.0
+0.8,EDF-VD virtual deadlines,100,0,0.0
+0.9,EVD,100,0,0.0
+0.9,EDF-VD virtual deadlines,100,0,0.0
+0.95,EVD,100,0,0.0
+0.95,EDF-VD virtual deadlines,100,0,0.0

@@ -1,0 +1,105 @@
+\begin{figure*}[!htbp]
+\centering
+\begin{subfigure}[b]{0.45\textwidth}
+\begin{adjustbox}{width=\linewidth}
+\begin{tikzpicture}
+  \begin{axis}[
+    xlabel={$U_{LC}^{LC}(\Gamma)+U_{HC}^{LC}(\Gamma)$},
+    ylabel={Number of schedulable task sets (out of 1000)},
+    legend pos=north east,
+    legend style={font=\scriptsize},
+    grid=major,
+    grid style={draw=black!10},
+    ymin=0,
+    xtick={0.3,0.4,0.5,0.6,0.7,0.8,0.9}
+  ]
+    \addplot+[color=blue, mark=*] coordinates {(0.3,1000) (0.4,1000) (0.5,1000) (0.6,996) (0.7,972) (0.8,887) (0.9,707)};
+    \addplot+[color=red, mark=square*] coordinates {(0.3,1000) (0.4,1000) (0.5,1000) (0.6,187) (0.7,47) (0.8,9) (0.9,1)};
+    \addplot+[color=orange, mark=triangle*] coordinates {(0.3,913) (0.4,891) (0.5,781) (0.6,51) (0.7,4) (0.8,0) (0.9,0)};
+    \addplot+[color=green!60!black, mark=diamond*] coordinates {(0.3,1000) (0.4,1000) (0.5,1000) (0.6,164) (0.7,36) (0.8,4) (0.9,1)};
+    \legend{{EVD},{MC-Flex},{EDF-AD},{EDF-VD}}
+  \end{axis}
+\end{tikzpicture}
+\end{adjustbox}
+\caption{$U_{HC}^{HC}(\Gamma)=0.9$}
+\label{Graph12:0}
+\end{subfigure}
+\hfill
+\begin{subfigure}[b]{0.45\textwidth}
+\begin{adjustbox}{width=\linewidth}
+\begin{tikzpicture}
+  \begin{axis}[
+    xlabel={$U_{LC}^{LC}(\Gamma)+U_{HC}^{LC}(\Gamma)$},
+    ylabel={Number of schedulable task sets (out of 1000)},
+    legend pos=north east,
+    legend style={font=\scriptsize},
+    grid=major,
+    grid style={draw=black!10},
+    ymin=0,
+    xtick={0.3,0.4,0.5,0.6,0.7,0.8,0.9}
+  ]
+    \addplot+[color=blue, mark=*] coordinates {(0.3,1000) (0.4,1000) (0.5,988) (0.6,941) (0.7,851) (0.8,670) (0.9,511)};
+    \addplot+[color=red, mark=square*] coordinates {(0.3,1000) (0.4,849) (0.5,45) (0.6,10) (0.7,3) (0.8,0) (0.9,0)};
+    \addplot+[color=orange, mark=triangle*] coordinates {(0.3,615) (0.4,313) (0.5,4) (0.6,0) (0.7,1) (0.8,0) (0.9,0)};
+    \addplot+[color=green!60!black, mark=diamond*] coordinates {(0.3,1000) (0.4,741) (0.5,33) (0.6,8) (0.7,1) (0.8,0) (0.9,0)};
+    \legend{{EVD},{MC-Flex},{EDF-AD},{EDF-VD}}
+  \end{axis}
+\end{tikzpicture}
+\end{adjustbox}
+\caption{$U_{HC}^{HC}(\Gamma)=0.95$}
+\label{Graph12:1}
+\end{subfigure}
+\\[2mm]
+\begin{subfigure}[b]{0.45\textwidth}
+\begin{adjustbox}{width=\linewidth}
+\begin{tikzpicture}
+  \begin{axis}[
+    xlabel={$U_{LC}^{LC}(\Gamma)+U_{HC}^{LC}(\Gamma)$},
+    ylabel={Number of schedulable task sets (out of 1000)},
+    legend pos=north east,
+    legend style={font=\scriptsize},
+    grid=major,
+    grid style={draw=black!10},
+    ymin=0,
+    xtick={0.3,0.4,0.5,0.6,0.7,0.8,0.9}
+  ]
+    \addplot+[color=blue, mark=*] coordinates {(0.3,999) (0.4,977) (0.5,902) (0.6,748) (0.7,561) (0.8,433) (0.9,281)};
+    \addplot+[color=red, mark=square*] coordinates {(0.3,149) (0.4,8) (0.5,0) (0.6,0) (0.7,0) (0.8,0) (0.9,0)};
+    \addplot+[color=orange, mark=triangle*] coordinates {(0.3,22) (0.4,0) (0.5,0) (0.6,0) (0.7,0) (0.8,0) (0.9,0)};
+    \addplot+[color=green!60!black, mark=diamond*] coordinates {(0.3,115) (0.4,6) (0.5,0) (0.6,0) (0.7,0) (0.8,0) (0.9,0)};
+    \legend{{EVD},{MC-Flex},{EDF-AD},{EDF-VD}}
+  \end{axis}
+\end{tikzpicture}
+\end{adjustbox}
+\caption{$U_{HC}^{HC}(\Gamma)=0.98$}
+\label{Graph12:2}
+\end{subfigure}
+\hfill
+\begin{subfigure}[b]{0.45\textwidth}
+\begin{adjustbox}{width=\linewidth}
+\begin{tikzpicture}
+  \begin{axis}[
+    xlabel={$U_{LC}^{LC}(\Gamma)+U_{HC}^{LC}(\Gamma)$},
+    ylabel={Number of schedulable task sets (out of 1000)},
+    legend pos=north east,
+    legend style={font=\scriptsize},
+    grid=major,
+    grid style={draw=black!10},
+    ymin=0,
+    xtick={0.3,0.4,0.5,0.6,0.7,0.8,0.9}
+  ]
+    \addplot+[color=blue, mark=*] coordinates {(0.3,975) (0.4,901) (0.5,747) (0.6,580) (0.7,391) (0.8,265) (0.9,164)};
+    \addplot+[color=red, mark=square*] coordinates {(0.3,5) (0.4,0) (0.5,0) (0.6,0) (0.7,0) (0.8,0) (0.9,0)};
+    \addplot+[color=orange, mark=triangle*] coordinates {(0.3,0) (0.4,0) (0.5,0) (0.6,0) (0.7,0) (0.8,0) (0.9,0)};
+    \addplot+[color=green!60!black, mark=diamond*] coordinates {(0.3,3) (0.4,0) (0.5,0) (0.6,0) (0.7,0) (0.8,0) (0.9,0)};
+    \legend{{EVD},{MC-Flex},{EDF-AD},{EDF-VD}}
+  \end{axis}
+\end{tikzpicture}
+\end{adjustbox}
+\caption{$U_{HC}^{HC}(\Gamma)=0.99$}
+\label{Graph12:3}
+\end{subfigure}
+\\[2mm]
+\caption{Schedulable task sets when the \textit{HC}-scenario utilization is close to one.}
+\label{Graph12}
+\end{figure*}

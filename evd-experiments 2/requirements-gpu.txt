@@ -1,0 +1,5 @@
+numpy>=1.22
+pytest>=7
+# Pick the CuPy wheel that matches your CUDA driver (check with: nvidia-smi):
+cupy-cuda12x        # CUDA 12.x
+# cupy-cuda11x      # CUDA 11.x  (use this line instead for an older driver)

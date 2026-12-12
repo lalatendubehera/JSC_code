@@ -1,0 +1,48 @@
+\begin{figure}[!htbp]
+\centering
+\begin{adjustbox}{width=0.6\linewidth}
+\begin{tikzpicture}
+  \begin{axis}[
+    xlabel={Utilization $U_B$},
+    ylabel={Schedulable task sets (\%)},
+    legend pos=south west,legend style={font=\scriptsize},
+    grid=major,
+    grid style={draw=black!10},
+    ymin=0,
+    xmin=0.7,
+    xmax=0.975,
+    xtick={0.7,0.8,0.9,0.975}
+  ]
+    \addplot+[color=blue, mark=*] coordinates {(0.7,91.5) (0.75,87.2) (0.8,82.6) (0.85,74.1) (0.9,65.5) (0.95,46.1) (0.975,33.3)};
+    \addplot+[color=red] coordinates {(0.7,91.5) (0.75,87) (0.8,82.6) (0.85,73.7) (0.9,64.7) (0.95,44.5) (0.975,32.6)};
+    \addplot+[color=orange] coordinates {(0.7,91.5) (0.75,87.1) (0.8,82.5) (0.85,73.9) (0.9,64.7) (0.95,44.6) (0.975,32.7)};
+    \addplot+[color=green!60!black] coordinates {(0.7,91.1) (0.75,85.7) (0.8,80.6) (0.85,71.7) (0.9,60.7) (0.95,38.9) (0.975,27.4)};
+    \addplot+[color=violet] coordinates {(0.7,63.2) (0.75,55.8) (0.8,49) (0.85,40.7) (0.9,32.1) (0.95,18.1) (0.975,12.2)};
+    \addplot+[color=red, mark=square*] coordinates {(0.7,77.4) (0.75,61.2) (0.8,47.4) (0.85,29) (0.9,16.3) (0.95,5.9) (0.975,1.4)};
+    \legend{{EVD},{ECDF},{Gu--Easwaran},{EVD (Tests A--C)},{Ekberg--Yi},{MC-Flex}}
+  \end{axis}
+\end{tikzpicture}
+\end{adjustbox}
+\caption{Complete EVD versus the deadline tunings on the default generator with integer time ($n=10$).}
+\label{fig:e15}
+\end{figure}
+
+\begin{table}[!htbp]
+\centering
+\caption{Default generator with integer time, $n=10$ (7000 task sets): admitted task sets, weighted schedulability $W$ over $U_B\in\{0.70,\ldots,0.975\}$, task sets admitted by the algorithm but rejected by EVD, admission time per task set, and task sets rejected because an analysis budget was exceeded.}
+\label{tab:e15}
+\begin{tabular}{lcccccc}
+\toprule
+Algorithm & Admitted & $W$ & Rejected by EVD & Mean (ms) & Max (ms) & Budget \\
+\midrule
+EVD & 4803 & 0.6645 & 0 & 2810.819 & 1742791.4 & 3 \\
+EVD (Tests A--C) & 4561 & 0.6275 & 0 & 24.287 & 7401.4 & 0 \\
+ECDF & 4766 & 0.6588 & 0 & 881.947 & 451930.7 & 0 \\
+Gu--Easwaran & 4770 & 0.6594 & 0 & 3151.583 & 362829.9 & 0 \\
+Ekberg--Yi & 2711 & 0.3677 & 0 & 81.184 & 7507.0 & 0 \\
+MC-Flex & 2386 & 0.3110 & 0 & 0.026 & 3.4 & 0 \\
+EDF-VD & 2357 & 0.3068 & 0 & 0.014 & 4.9 & 0 \\
+EDF-AD & 2139 & 0.2759 & 0 & 0.011 & 2.2 & 0 \\
+\botrule
+\end{tabular}
+\end{table}

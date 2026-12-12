@@ -1,0 +1,23 @@
+\begin{figure}[!htbp]
+\centering
+\begin{adjustbox}{width=0.6\linewidth}
+\begin{tikzpicture}
+  \begin{axis}[
+    xlabel={Utilization $U_B$},
+    ylabel={Task sets with \textit{HC} miss (\%)},
+    legend pos=north west,
+    legend style={font=\scriptsize},
+    grid=major,
+    grid style={draw=black!10},
+    ymin=0,
+    xtick={0.5,0.6,0.7,0.8,0.9,0.95}
+  ]
+    \addplot+[color=blue, mark=*] coordinates {(0.5,0) (0.6,0) (0.7,0) (0.8,0) (0.9,0) (0.95,0)};
+    \addplot+[color=red] coordinates {(0.5,0) (0.6,0) (0.7,0) (0.8,0) (0.9,0) (0.95,0)};
+    \legend{{EVD},{EDF-VD virtual deadlines}}
+  \end{axis}
+\end{tikzpicture}
+\end{adjustbox}
+\caption{Task sets admitted only by EVD: percentage of task sets with at least one \textit{HC} deadline miss when executed with EVD's virtual deadlines and with EDF-VD's scaling factor.}
+\label{Graph10}
+\end{figure}

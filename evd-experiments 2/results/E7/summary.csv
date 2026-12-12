@@ -1,0 +1,10 @@
+algorithm,task_sets_evaluated,accepted,EVD_accepted_same_sets,accepted_by_X_not_EVD,accepted_by_EVD_not_X
+MC-Flex,277400,232077,267944,0,35867
+EDF-AD,277400,223068,267944,0,44876
+EDF-VD,277400,231607,267944,0,36337
+EDF-AD-E,277400,232077,267944,0,35867
+Ekberg-Yi,38000,30576,36014,0,5438
+EVD (all task sets),277400,267944,,,
+"EVD only, sets evaluated by all five",38000,2013,,,
+check: EDF-AD but not EDF-VD,,0,,,
+check: EDF-AD-E != EVD Test A,,0,,,

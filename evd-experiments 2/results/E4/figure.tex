@@ -1,0 +1,83 @@
+\begin{figure}[!htbp]
+\centering
+\begin{adjustbox}{width=0.6\linewidth}
+\begin{tikzpicture}
+  \begin{axis}[
+    xlabel={Utilization $U_B$},
+    ylabel={Number of schedulable task sets (out of 1000)},
+    legend pos=south west,
+    legend style={font=\scriptsize},
+    grid=major,
+    grid style={draw=black!10},
+    ymin=0,
+    xmin=0.05,
+    xmax=0.95,
+    xtick={0.1,0.3,0.5,0.7,0.9}
+  ]
+    \addplot+[color=blue, mark=*] coordinates {(0.05,1000) (0.1,1000) (0.15,1000) (0.2,1000) (0.25,1000) (0.3,1000) (0.35,1000) (0.4,1000) (0.45,1000) (0.5,1000) (0.55,1000) (0.6,1000) (0.65,1000) (0.7,1000) (0.75,1000) (0.8,1000) (0.85,979) (0.9,902) (0.95,709)};
+    \addplot+[color=red, mark=square*] coordinates {(0.05,1000) (0.1,1000) (0.15,1000) (0.2,1000) (0.25,1000) (0.3,1000) (0.35,1000) (0.4,1000) (0.45,1000) (0.5,1000) (0.55,1000) (0.6,1000) (0.65,1000) (0.7,1000) (0.75,1000) (0.8,770) (0.85,424) (0.9,194) (0.95,27)};
+    \addplot+[color=orange, mark=triangle*] coordinates {(0.05,1000) (0.1,1000) (0.15,1000) (0.2,1000) (0.25,1000) (0.3,1000) (0.35,1000) (0.4,1000) (0.45,1000) (0.5,1000) (0.55,1000) (0.6,1000) (0.65,1000) (0.7,1000) (0.75,1000) (0.8,770) (0.85,424) (0.9,194) (0.95,27)};
+    \addplot+[color=green!60!black, mark=diamond*] coordinates {(0.05,1000) (0.1,1000) (0.15,1000) (0.2,1000) (0.25,1000) (0.3,1000) (0.35,1000) (0.4,1000) (0.45,1000) (0.5,1000) (0.55,1000) (0.6,1000) (0.65,1000) (0.7,1000) (0.75,1000) (0.8,770) (0.85,424) (0.9,194) (0.95,27)};
+    \legend{{EVD},{MC-Flex},{EDF-AD},{EDF-VD}}
+  \end{axis}
+\end{tikzpicture}
+\end{adjustbox}
+\caption{Comparison of schedulable task sets for different $U_B$ at criticality factor 2.}
+\label{Graph4-cf2}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\begin{adjustbox}{width=0.6\linewidth}
+\begin{tikzpicture}
+  \begin{axis}[
+    xlabel={Utilization $U_B$},
+    ylabel={Number of schedulable task sets (out of 1000)},
+    legend pos=south west,
+    legend style={font=\scriptsize},
+    grid=major,
+    grid style={draw=black!10},
+    ymin=0,
+    xmin=0.05,
+    xmax=0.95,
+    xtick={0.1,0.3,0.5,0.7,0.9}
+  ]
+    \addplot+[color=blue, mark=*] coordinates {(0.05,1000) (0.1,1000) (0.15,1000) (0.2,1000) (0.25,1000) (0.3,1000) (0.35,1000) (0.4,1000) (0.45,1000) (0.5,1000) (0.55,1000) (0.6,1000) (0.65,1000) (0.7,1000) (0.75,1000) (0.8,1000) (0.85,1000) (0.9,975) (0.95,907)};
+    \addplot+[color=red, mark=square*] coordinates {(0.05,1000) (0.1,1000) (0.15,1000) (0.2,1000) (0.25,1000) (0.3,1000) (0.35,1000) (0.4,1000) (0.45,1000) (0.5,1000) (0.55,1000) (0.6,1000) (0.65,1000) (0.7,1000) (0.75,1000) (0.8,848) (0.85,670) (0.9,399) (0.95,112)};
+    \addplot+[color=orange, mark=triangle*] coordinates {(0.05,1000) (0.1,1000) (0.15,1000) (0.2,1000) (0.25,1000) (0.3,1000) (0.35,1000) (0.4,1000) (0.45,1000) (0.5,1000) (0.55,1000) (0.6,1000) (0.65,1000) (0.7,1000) (0.75,1000) (0.8,848) (0.85,670) (0.9,399) (0.95,112)};
+    \addplot+[color=green!60!black, mark=diamond*] coordinates {(0.05,1000) (0.1,1000) (0.15,1000) (0.2,1000) (0.25,1000) (0.3,1000) (0.35,1000) (0.4,1000) (0.45,1000) (0.5,1000) (0.55,1000) (0.6,1000) (0.65,1000) (0.7,1000) (0.75,1000) (0.8,848) (0.85,670) (0.9,399) (0.95,112)};
+    \legend{{EVD},{MC-Flex},{EDF-AD},{EDF-VD}}
+  \end{axis}
+\end{tikzpicture}
+\end{adjustbox}
+\caption{Comparison of schedulable task sets for different $U_B$ at criticality factor 3.}
+\label{Graph4-cf3}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\begin{adjustbox}{width=0.6\linewidth}
+\begin{tikzpicture}
+  \begin{axis}[
+    xlabel={Utilization $U_B$},
+    ylabel={Number of schedulable task sets (out of 1000)},
+    legend pos=south west,
+    legend style={font=\scriptsize},
+    grid=major,
+    grid style={draw=black!10},
+    ymin=0,
+    xmin=0.05,
+    xmax=0.95,
+    xtick={0.1,0.3,0.5,0.7,0.9}
+  ]
+    \addplot+[color=blue, mark=*] coordinates {(0.05,1000) (0.1,1000) (0.15,1000) (0.2,1000) (0.25,1000) (0.3,1000) (0.35,1000) (0.4,1000) (0.45,1000) (0.5,1000) (0.55,1000) (0.6,1000) (0.65,1000) (0.7,1000) (0.75,1000) (0.8,1000) (0.85,1000) (0.9,999) (0.95,977)};
+    \addplot+[color=red, mark=square*] coordinates {(0.05,1000) (0.1,1000) (0.15,1000) (0.2,1000) (0.25,1000) (0.3,1000) (0.35,1000) (0.4,1000) (0.45,1000) (0.5,1000) (0.55,1000) (0.6,1000) (0.65,1000) (0.7,1000) (0.75,1000) (0.8,952) (0.85,861) (0.9,698) (0.95,328)};
+    \addplot+[color=orange, mark=triangle*] coordinates {(0.05,1000) (0.1,1000) (0.15,1000) (0.2,1000) (0.25,1000) (0.3,1000) (0.35,1000) (0.4,1000) (0.45,1000) (0.5,1000) (0.55,1000) (0.6,1000) (0.65,1000) (0.7,1000) (0.75,1000) (0.8,952) (0.85,861) (0.9,698) (0.95,328)};
+    \addplot+[color=green!60!black, mark=diamond*] coordinates {(0.05,1000) (0.1,1000) (0.15,1000) (0.2,1000) (0.25,1000) (0.3,1000) (0.35,1000) (0.4,1000) (0.45,1000) (0.5,1000) (0.55,1000) (0.6,1000) (0.65,1000) (0.7,1000) (0.75,1000) (0.8,952) (0.85,861) (0.9,698) (0.95,328)};
+    \legend{{EVD},{MC-Flex},{EDF-AD},{EDF-VD}}
+  \end{axis}
+\end{tikzpicture}
+\end{adjustbox}
+\caption{Comparison of schedulable task sets for different $U_B$ at criticality factor 4.}
+\label{Graph4-cf4}
+\end{figure}

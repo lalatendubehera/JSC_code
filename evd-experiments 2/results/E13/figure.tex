@@ -1,0 +1,71 @@
+\begin{figure*}[!htbp]
+\centering
+\begin{subfigure}[b]{0.45\textwidth}
+\begin{adjustbox}{width=\linewidth}
+\begin{tikzpicture}
+  \begin{axis}[
+    xlabel={Utilization $U_B$},
+    ylabel={Number of schedulable task sets (out of 1000)},
+    legend pos=south west,legend style={font=\scriptsize},
+    grid=major,
+    grid style={draw=black!10},
+    ymin=0,
+    xmin=0.05,
+    xmax=0.95,
+    xtick={0.1,0.3,0.5,0.7,0.9}
+  ]
+    \addplot+[color=blue, mark=*] coordinates {(0.05,1000) (0.1,1000) (0.15,1000) (0.2,1000) (0.25,1000) (0.3,1000) (0.35,1000) (0.4,1000) (0.45,1000) (0.5,1000) (0.55,1000) (0.6,1000) (0.65,1000) (0.7,1000) (0.75,1000) (0.8,1000) (0.85,995) (0.9,979) (0.95,920)};
+    \addplot+[color=violet, mark=pentagon*] coordinates {(0.05,1000) (0.1,1000) (0.15,1000) (0.2,1000) (0.25,1000) (0.3,997) (0.35,997) (0.4,987) (0.45,988) (0.5,965) (0.55,948) (0.6,921) (0.65,907) (0.7,854) (0.75,796) (0.8,734) (0.85,638) (0.9,518) (0.95,415)};
+    \addplot+[color=red, mark=square*] coordinates {(0.05,1000) (0.1,1000) (0.15,1000) (0.2,1000) (0.25,1000) (0.3,1000) (0.35,1000) (0.4,1000) (0.45,1000) (0.5,1000) (0.55,1000) (0.6,1000) (0.65,1000) (0.7,1000) (0.75,1000) (0.8,842) (0.85,665) (0.9,418) (0.95,133)};
+    \addplot+[color=green!60!black, mark=diamond*] coordinates {(0.05,1000) (0.1,1000) (0.15,1000) (0.2,1000) (0.25,1000) (0.3,1000) (0.35,1000) (0.4,1000) (0.45,1000) (0.5,1000) (0.55,1000) (0.6,1000) (0.65,1000) (0.7,1000) (0.75,1000) (0.8,842) (0.85,663) (0.9,409) (0.95,119)};
+    \legend{{EVD},{Ekberg-Yi},{MC-Flex},{EDF-VD}}
+  \end{axis}
+\end{tikzpicture}
+\end{adjustbox}
+\caption{Periods in ms, WCETs in $\mu$s}
+\label{fig:e13:0}
+\end{subfigure}
+\hfill
+\begin{subfigure}[b]{0.45\textwidth}
+\begin{adjustbox}{width=\linewidth}
+\begin{tikzpicture}
+  \begin{axis}[
+    xlabel={Utilization $U_B$},
+    ylabel={Number of schedulable task sets (out of 1000)},
+    legend pos=south west,legend style={font=\scriptsize},
+    grid=major,
+    grid style={draw=black!10},
+    ymin=0,
+    xmin=0.05,
+    xmax=0.95,
+    xtick={0.1,0.3,0.5,0.7,0.9}
+  ]
+    \addplot+[color=blue, mark=*] coordinates {(0.05,999) (0.1,999) (0.15,999) (0.2,999) (0.25,996) (0.3,993) (0.35,992) (0.4,992) (0.45,985) (0.5,984) (0.55,977) (0.6,969) (0.65,949) (0.7,911) (0.75,857) (0.8,806) (0.85,717) (0.9,607) (0.95,389)};
+    \addplot+[color=violet, mark=pentagon*] coordinates {(0.05,992) (0.1,986) (0.15,953) (0.2,944) (0.25,927) (0.3,910) (0.35,889) (0.4,861) (0.45,855) (0.5,817) (0.55,760) (0.6,731) (0.65,697) (0.7,632) (0.75,558) (0.8,490) (0.85,407) (0.9,321) (0.95,181)};
+    \addplot+[color=red, mark=square*] coordinates {(0.05,996) (0.1,996) (0.15,998) (0.2,997) (0.25,994) (0.3,989) (0.35,987) (0.4,985) (0.45,976) (0.5,963) (0.55,940) (0.6,902) (0.65,857) (0.7,774) (0.75,612) (0.8,474) (0.85,290) (0.9,163) (0.95,59)};
+    \addplot+[color=green!60!black, mark=diamond*] coordinates {(0.05,996) (0.1,996) (0.15,997) (0.2,997) (0.25,994) (0.3,989) (0.35,985) (0.4,985) (0.45,975) (0.5,962) (0.55,939) (0.6,901) (0.65,855) (0.7,771) (0.75,611) (0.8,468) (0.85,285) (0.9,157) (0.95,52)};
+    \legend{{EVD},{Ekberg-Yi},{MC-Flex},{EDF-VD}}
+  \end{axis}
+\end{tikzpicture}
+\end{adjustbox}
+\caption{Integer time (ms)}
+\label{fig:e13:1}
+\end{subfigure}
+\\[2mm]
+\caption{Comparison with the demand-based greedy deadline tuning of Ekberg and Yi ($n=10$).}
+\label{fig:e13}
+\end{figure*}
+
+\begin{table}[!htbp]
+\centering
+\caption{EVD versus Ekberg--Yi (EY) over all utilizations (19\,000 task sets per setting): admitted task sets, task sets admitted by only one of the two algorithms, task sets admitted by Test~C of EVD, weighted schedulability $W$, and mean admission time $t$ per task set in ms.}
+\label{tab:e13}
+\begin{tabular}{lccccccccc}
+\toprule
+Setting & EVD & EY & EVD only & EY only & Test C & $W$ EVD & $W$ EY & $t$ EVD & $t$ EY \\
+\midrule
+$\mu$s WCETs & 18894 & 16665 & 2229 & 0 & 59 & 0.990 & 0.797 & 1.93 & 57.3 \\
+integer (ms) & 17120 & 13911 & 3209 & 0 & 46 & 0.833 & 0.611 & 6.00 & 62.9 \\
+\botrule
+\end{tabular}
+\end{table}

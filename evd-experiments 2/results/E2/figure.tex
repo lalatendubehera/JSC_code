@@ -1,0 +1,27 @@
+\begin{figure}[!htbp]
+\centering
+\begin{adjustbox}{width=0.6\linewidth}
+\begin{tikzpicture}
+  \begin{axis}[
+    xlabel={Utilization $U_B$},
+    ylabel={Number of schedulable task sets (out of 1000)},
+    legend pos=south west,
+    legend style={font=\scriptsize},
+    grid=major,
+    grid style={draw=black!10},
+    ymin=0,
+    xmin=0.05,
+    xmax=0.95,
+    xtick={0.1,0.3,0.5,0.7,0.9}
+  ]
+    \addplot+[color=blue, mark=*] coordinates {(0.05,1000) (0.1,1000) (0.15,1000) (0.2,1000) (0.25,1000) (0.3,1000) (0.35,1000) (0.4,1000) (0.45,1000) (0.5,1000) (0.55,1000) (0.6,1000) (0.65,1000) (0.7,1000) (0.75,1000) (0.8,1000) (0.85,1000) (0.9,994) (0.95,964)};
+    \addplot+[color=red, mark=square*] coordinates {(0.05,1000) (0.1,1000) (0.15,1000) (0.2,1000) (0.25,1000) (0.3,1000) (0.35,1000) (0.4,1000) (0.45,1000) (0.5,1000) (0.55,1000) (0.6,1000) (0.65,1000) (0.7,1000) (0.75,1000) (0.8,887) (0.85,643) (0.9,356) (0.95,55)};
+    \addplot+[color=orange, mark=triangle*] coordinates {(0.05,1000) (0.1,1000) (0.15,1000) (0.2,1000) (0.25,1000) (0.3,1000) (0.35,1000) (0.4,1000) (0.45,1000) (0.5,1000) (0.55,1000) (0.6,1000) (0.65,1000) (0.7,1000) (0.75,999) (0.8,886) (0.85,601) (0.9,163) (0.95,1)};
+    \addplot+[color=green!60!black, mark=diamond*] coordinates {(0.05,1000) (0.1,1000) (0.15,1000) (0.2,1000) (0.25,1000) (0.3,1000) (0.35,1000) (0.4,1000) (0.45,1000) (0.5,1000) (0.55,1000) (0.6,1000) (0.65,1000) (0.7,1000) (0.75,1000) (0.8,887) (0.85,639) (0.9,337) (0.95,41)};
+    \legend{{EVD},{MC-Flex},{EDF-AD},{EDF-VD}}
+  \end{axis}
+\end{tikzpicture}
+\end{adjustbox}
+\caption{Comparison of schedulable task sets for different $U_B$ ($n=20$).}
+\label{Graph2}
+\end{figure}

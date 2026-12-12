@@ -1,0 +1,3 @@
+numpy>=1.22
+matplotlib>=3.5      # optional: PNG previews
+pytest>=7            # optional: unit tests
